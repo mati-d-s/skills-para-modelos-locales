@@ -1,0 +1,13 @@
+# arrancar-modelo-local-verificable — Iniciar un modelo local y comprobar su configuración efectiva.
+
+- Usarla al conectar un cliente a un servidor de inferencia local.
+- NO usarla para asumir capacidades o aceleración por el nombre del modelo.
+- Paso 1: Identificar memoria disponible, backend y archivos de pesos; conservar la configuración que funciona.
+- Paso 2: Crear un perfil separado con límites de contexto y pasos adecuados al equipo.
+- Paso 3: Comprobar que el puerto pertenece al proceso esperado antes de reutilizarlo o iniciar otra instancia.
+- Paso 4: Esperar disponibilidad con timeout; consultar el identificador exacto expuesto por el servidor.
+- Paso 5: Probar texto y cada capacidad requerida por separado, incluidas herramientas o imágenes.
+- Paso 6: Medir latencia y memoria; registrar parámetros efectivos y restaurar el perfil anterior si falla.
+- Error común 1: Si el puerto está ocupado por otro modelo, informar el conflicto y evitar cerrar procesos ajenos.
+- Error común 2: Si hay falta de memoria, reducir una variable por vez y repetir la prueba mínima.
+- Error común 3: Si el cliente acepta el perfil pero ignora sus límites, verificar su configuración efectiva antes de evaluar.
