@@ -1,7 +1,7 @@
 # registrar-android-acotado — Capturar logs Android útiles sin dejar procesos abiertos.
 
-- Usarla al diagnosticar una actualización o fallo reproducible con ADB.
-- NO usarla para registrar indefinidamente todo el contenido del dispositivo.
+- Usarla al capturar logs de un fallo reproducible con ADB, sin modificar paquetes.
+- NO usarla para auditar o deshabilitar paquetes (usar auditar-y-limpiar-android-adb), ni para registrar indefinidamente el dispositivo.
 - Paso 1: Confirmar dispositivo autorizado y seleccionar su identificador si hay varios.
 - Paso 2: Definir buffers, etiquetas, nivel de detalle y ventana temporal según el síntoma.
 - Paso 3: Iniciar la captura en un archivo local y reproducir el fallo una vez.
