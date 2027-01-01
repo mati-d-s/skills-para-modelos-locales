@@ -1,19 +1,10 @@
 # Skills para modelos locales
 
-Colección de instrucciones breves para elegir según el proyecto y la tarea.
-Cada skill contiene propósito, condiciones de uso, pasos y tres errores comunes.
+**25 guías prácticas en Markdown, organizadas en 8 temas**, para reutilizar flujos de trabajo entre proyectos con IA.
 
-## Arranque
+Cada skill indica cuándo usarla, cuándo no, los pasos concretos y tres errores comunes. La idea es elegir las que aportan a cada tarea y mantener el contexto acotado.
 
-1. Copiar el [prompt de arranque](ARRANQUE.md) y pegarlo al iniciar un proyecto o una tarea.
-2. Dar al modelo acceso al proyecto y describir el objetivo.
-3. Permitir que consulte este repositorio con sus herramientas, o colocar una copia local de la colección en `.agent-skills/`.
-4. Si el modelo no puede acceder al catálogo, pegar el índice y después únicamente las skills candidatas que solicite.
-
-El modelo elige de cero a tres skills según el trabajo. Descartar significa ignorar para la tarea actual; no borrar archivos.
-Las skills son propuestas de instrucciones: no se instalan automáticamente.
-
-## Índice por tema
+## Explorar por tema
 
 ### Inicio de proyectos
 
@@ -63,3 +54,12 @@ Las skills son propuestas de instrucciones: no se instalan automáticamente.
 ### Investigación y fuentes oficiales
 
 - [verificar-fechas-oficiales](skills/verificar-fechas-oficiales.md): Comparar fechas institucionales con evidencia trazable; NO para estimar fechas ausentes usando años anteriores.
+
+## Cómo usar la colección
+
+1. Definí el objetivo y revisá el contexto del proyecto.
+2. Consultá el índice y abrí las skills cuyo alcance coincida con la tarea.
+3. Para que el modelo haga la selección, usá el [prompt de arranque](ARRANQUE.md): elige de cero a tres skills y descarta las demás.
+4. Si el modelo no puede acceder al repositorio, compartí el índice y después únicamente las skills elegidas, o usá una copia local en `.agent-skills/`.
+
+Descartar significa ignorar para la tarea actual; no borrar archivos. Las skills son guías de trabajo y no se instalan automáticamente.
