@@ -1,7 +1,7 @@
 # mantener-metadatos-idempotentes — Ampliar un inventario sin duplicar ni desalinear registros.
 
-- Usarla al agregar capturas o sesiones a un dataset existente.
-- NO usarla para inventar condiciones de adquisición a partir de nombres ambiguos.
+- Usarla al incorporar capturas o sesiones a un inventario existente sin repetir claves en ejecuciones sucesivas.
+- NO usarla para transformar imágenes (usar normalizar-corpus-visual), resolver nombres contra catálogos (usar normalizar-con-catalogo) ni inferir condiciones desde nombres ambiguos.
 - Paso 1: Definir clave única y esquema de campos antes de generar nuevas filas.
 - Paso 2: Leer el inventario existente y validar duplicados de clave.
 - Paso 3: Generar metadatos solo desde convenciones documentadas o registros de captura.
