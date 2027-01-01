@@ -1,7 +1,7 @@
 # normalizar-con-catalogo — Normalizar entidades sin inventar correspondencias.
 
-- Usarla al cruzar nombres libres con un padrón o catálogo oficial.
-- NO usarla para unir entidades mediante similitud sin revisión de ambigüedades.
+- Usarla al resolver nombres de entidades contra un padrón o catálogo oficial.
+- NO usarla para transformar imágenes (usar normalizar-corpus-visual), ampliar inventarios (usar mantener-metadatos-idempotentes) ni asignar por similitud sin revisar ambigüedades.
 - Paso 1: Conservar el valor original y registrar la versión del catálogo.
 - Paso 2: Crear una clave de comparación normalizando espacios, mayúsculas y diacríticos; conservar identificadores como texto.
 - Paso 3: Buscar primero una coincidencia exacta y única de la clave normalizada.
