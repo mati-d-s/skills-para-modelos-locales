@@ -5,12 +5,12 @@ Cada skill contiene propósito, condiciones de uso, pasos y tres errores comunes
 
 ## Arranque
 
-1. Colocar esta colección en `.agent-skills/` dentro del proyecto y dar al modelo acceso a los archivos.
-2. Pegar el bloque de `ARRANQUE.md` al comenzar una tarea.
-3. Permitir que consulte el índice y abra únicamente las skills pertinentes.
-4. Si el modelo no puede leer archivos, pegar el índice y luego las skills que seleccione.
+1. Copiar el [prompt de arranque](ARRANQUE.md) y pegarlo al iniciar un proyecto o una tarea.
+2. Dar al modelo acceso al proyecto y describir el objetivo.
+3. Permitir que consulte este repositorio con sus herramientas, o colocar una copia local de la colección en `.agent-skills/`.
+4. Si el modelo no puede acceder al catálogo, pegar el índice y después únicamente las skills candidatas que solicite.
 
-Descartar significa ignorar para la tarea actual; no borrar archivos.
+El modelo elige de cero a tres skills según el trabajo. Descartar significa ignorar para la tarea actual; no borrar archivos.
 Las skills son propuestas de instrucciones: no se instalan automáticamente.
 
 ## Índice
