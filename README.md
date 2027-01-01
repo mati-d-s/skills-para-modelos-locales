@@ -93,3 +93,7 @@ El verificador inspecciona el commit indicado; guardar los cambios en un commit 
 - Guardar los cambios en un commit y ejecutar `./scripts/verificar-coleccion.ps1 -Repository . -Ref HEAD` con PowerShell 7; corregir los errores antes de abrir el pull request.
 
 La validación automática comprueba además la plantilla, el orden de pasos y casos, y patrones habituales de rutas absolutas dentro de las skills.
+
+## Licencia
+
+Este repositorio se distribuye bajo la licencia [MIT](LICENSE).
