@@ -1,7 +1,7 @@
 # normalizar-corpus-visual — Unir imágenes normalizadas con etiquetas sin perder trazabilidad.
 
-- Usarla con corpus fotográficos y metadatos de múltiples fuentes.
-- NO usarla para tratar un hash como anonimización suficiente del contenido.
+- Usarla al normalizar archivos de imagen y unir sus etiquetas conservando el mapa de origen.
+- NO usarla para resolver entidades contra padrones (usar normalizar-con-catalogo), ampliar solo el inventario (usar mantener-metadatos-idempotentes) ni tratar hashes como anonimización suficiente.
 - Paso 1: Conservar originales y producir una copia normalizada con orientación y espacio de color definidos.
 - Paso 2: Asignar un identificador estable por contenido y guardar el mapa de origen en un archivo privado.
 - Paso 3: Extraer variables siempre sobre la misma versión normalizada.
