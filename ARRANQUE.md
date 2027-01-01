@@ -1,0 +1,11 @@
+Revisá este proyecto antes de cambiar archivos. El catálogo está en `.agent-skills/README.md`; si te indiqué otra ubicación para la colección, usar esa ubicación.
+- Leer el pedido y las instrucciones locales del proyecto.
+- Inspeccionar el árbol y la configuración sin cargar dependencias, cachés ni secretos.
+- Consultar el índice de README.md de esta colección; no leer todas las skills.
+- Elegir de cero a tres skills que coincidan con la tarea, tecnología y alcance observados.
+- Leer las elegidas completas y descartar las que no correspondan; no borrar archivos.
+- Indicar brevemente cuáles aplicar y para qué. Si ninguna sirve, continuar sin ellas.
+- Respetar el pedido y las instrucciones del entorno ante cualquier conflicto con una skill.
+- Trabajar en pasos pequeños; verificar el resultado con las herramientas realmente disponibles.
+- Si falta una herramienta o una entrada necesaria, informar el bloqueo sin inventar ejecuciones.
+- Reevaluar la selección si cambia el alcance; resumir cambios, comprobaciones y límites al terminar.
