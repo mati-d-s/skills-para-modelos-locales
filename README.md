@@ -1,6 +1,6 @@
 # Skills para modelos locales
 
-**25 guías prácticas en Markdown, organizadas en 8 temas**, para reutilizar flujos de trabajo entre proyectos con IA.
+**28 guías prácticas en Markdown, organizadas en 8 temas**, para reutilizar flujos de trabajo entre proyectos con IA.
 
 Cada skill indica cuándo usarla, cuándo no, los pasos concretos y tres errores comunes. La idea es elegir las que aportan a cada tarea y mantener el contexto acotado.
 
@@ -13,6 +13,7 @@ Cada skill indica cuándo usarla, cuándo no, los pasos concretos y tres errores
 ### Desarrollo web y APIs
 
 - [corregir-api-con-regresiones](skills/corregir-api-con-regresiones.md): Corregir endpoints con cambios acotados y evidencia de regresión; NO para tratar un test placeholder o mocks como cobertura completa de integración.
+- [exponer-servicio-local-en-lan](skills/exponer-servicio-local-en-lan.md): Publicar una herramienta web local en la red privada con acceso temporal; NO para exponer servicios a internet, abrir puertos en el router ni guardar contraseñas en el código.
 - [persistir-estado-de-interfaz](skills/persistir-estado-de-interfaz.md): Conservar archivos y selección al recargar una interfaz de trabajo; NO para guardar datos importantes solo en memoria de componentes.
 
 ### Datos, correo y automatización
@@ -22,6 +23,7 @@ Cada skill indica cuándo usarla, cuándo no, los pasos concretos y tres errores
 - [mantener-metadatos-idempotentes](skills/mantener-metadatos-idempotentes.md): Ampliar un inventario sin duplicar ni desalinear registros; NO para inventar condiciones de adquisición a partir de nombres ambiguos.
 - [normalizar-con-catalogo](skills/normalizar-con-catalogo.md): Normalizar entidades sin inventar correspondencias; NO para unir entidades mediante similitud sin revisión de ambigüedades.
 - [preparar-tablas-para-bi](skills/preparar-tablas-para-bi.md): Entregar tablas tipadas y verificadas para análisis; NO para depender de colores o celdas combinadas como datos.
+- [probar-pipeline-con-mocks-offline](skills/probar-pipeline-con-mocks-offline.md): Validar pipelines modulares por CLI antes de consumir APIs externas; NO para dar por probada una integración real usando solo datos simulados.
 - [procesar-lotes-reanudables](skills/procesar-lotes-reanudables.md): Procesar registros por tandas sin perder avances; NO para una operación pequeña que deba ser atómica.
 
 ### IA local, agentes y RAG
@@ -46,6 +48,7 @@ Cada skill indica cuándo usarla, cuándo no, los pasos concretos y tres errores
 
 ### Diagnóstico y dispositivos
 
+- [auditar-y-limpiar-android-adb](skills/auditar-y-limpiar-android-adb.md): Auditar un dispositivo Android y aplicar limpieza reversible por ADB; NO para desinstalar paquetes de sistema, usar root ni abrir menús de fábrica.
 - [capturar-camara-http](skills/capturar-camara-http.md): Capturar imágenes HTTP y restablecer controles del dispositivo; NO para adivinar endpoints o credenciales de dispositivos.
 - [diagnosticar-fallos-windows](skills/diagnosticar-fallos-windows.md): Correlacionar cierres con eventos y recursos antes de corregir; NO para aplicar ajustes masivos o atribuir causas solo por un código de error.
 - [medir-termicas-por-etapas](skills/medir-termicas-por-etapas.md): Comparar temperatura y ventilación con muestras trazables; NO para forzar ventiladores o cargas sin sensores y límites comprobados.
