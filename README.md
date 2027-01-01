@@ -66,3 +66,17 @@ Cada skill indica cuándo usarla, cuándo no, los pasos concretos y tres errores
 4. Si el modelo no puede acceder al repositorio, compartí el índice y después únicamente las skills elegidas, o usá una copia local en `.agent-skills/`.
 
 Descartar significa ignorar para la tarea actual; no borrar archivos. Las skills son guías de trabajo y no se instalan automáticamente.
+
+## Validación automática
+
+GitHub Actions valida cada push y pull request, y permite ejecutar la comprobación manualmente desde la pestaña Actions.
+
+La validación comprueba enlaces de skills, duplicados, skills sin listar, coincidencia entre índices, contador del README y límite de 40 líneas por skill. Un error devuelve código 1.
+
+Para validar el último commit local con PowerShell 7:
+
+```powershell
+./scripts/verificar-coleccion.ps1 -Repository . -Ref HEAD
+```
+
+El verificador inspecciona el commit indicado; guardar los cambios en un commit antes de ejecutarlo. Usar `-Ref origin/main` para revisar el remoto después de `git fetch origin`.
