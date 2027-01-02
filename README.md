@@ -89,6 +89,7 @@ El verificador inspecciona el commit indicado; guardar los cambios en un commit 
 - Explicar en el alcance cuándo elegir una guía cercana; actualizar también su descripción en los índices.
 - Evitar teoría, credenciales, datos sensibles, rutas absolutas y lógica exclusiva de un proyecto. Revisar manualmente información sensible: el validador no detecta todos los secretos.
 - Actualizar README.md e INDICE-PARA-PEGAR.md con la misma entrada y en el mismo orden temático; ajustar el contador si cambia la cantidad de skills.
+- Agrupar en un solo commit los cambios relacionados: skills, ambos índices, contador y ajustes del validador que dependan entre sí. Preparar y verificar el conjunto completo antes del push; evitar publicar commits intermedios inconsistentes que disparen fallos y correos de CI.
 - Conservar la selección bajo demanda de cero a tres skills; no cargar toda la colección.
 - Guardar los cambios en un commit y ejecutar `./scripts/verificar-coleccion.ps1 -Repository . -Ref HEAD` con PowerShell 7; corregir los errores antes de abrir el pull request.
 
